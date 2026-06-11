@@ -9,7 +9,7 @@
 </div>
 
 
-## 🔗 Connect with me
+## Connect with me
 
 <div align="center">
 
@@ -22,7 +22,7 @@
 
 ---
 
-## About
+## About Me
 
 I’m an MCA graduate with a strong interest in building modern, user-focused software. My journey started with web development, and over time I’ve developed experience creating full-stack applications using React on the frontend and Node.js, Express, MySQL, and MongoDB on the backend.
 
@@ -30,16 +30,16 @@ I enjoy turning ideas into practical, polished products—whether it’s designi
 
 Recently, I’ve started exploring Swift and iOS development to expand my skill set beyond the web ecosystem. Learning mobile development has given me a fresh perspective on software design and user interaction.
 
-Beyond programming, I have a strong interest in Japanese language and culture. That interest has inspired projects like KanaBloom and continues to influence the creative side of my work. I’m always excited to learn new technologies, take on meaningful challenges, and build applications that people genuinely enjoy using.
+I’m always excited to learn new technologies, take on meaningful challenges, and build applications that people genuinely enjoy using.
 
 ---
 
 ## Projects
 
-### 🎬 HinaFlix &nbsp; · &nbsp; [Live Demo](https://hinaflix.vercel.app/movies)
+### HinaFlix &nbsp; · &nbsp; [Live Demo](https://hinaflix.vercel.app/movies)
 A movie discovery platform with a clean, streaming-service-style interface. Browse, search, and explore films without the clutter.
 
-`React` `JavaScript` `REST API`  `Vite` `Tailwind` `PostgreSQL` `GrapgQL`
+`React` `JavaScript` `REST API`  `Vite` `Tailwind` `PostgreSQL` `GraphQL`
 
 ---
 
@@ -47,6 +47,35 @@ A movie discovery platform with a clean, streaming-service-style interface. Brow
 A Japanese learning app covering Hiragana, Katakana, vocabulary, and quizzes. Built for people who want to actually retain what they learn.
 
 `React` `Node.js` `Express` `MySQL`
+
+---
+
+### Natours &nbsp; · &nbsp; [Live Demo](https://vns05.github.io/Natours-N/#)
+
+A fully responsive travel and tourism landing page focused on modern UI/UX design, animations, and responsive layouts.
+
+`HTML5` `SCSS` `CSS3` `Responsive Design`
+
+---
+
+### Guess My Number &nbsp; · &nbsp; [Live Demo](https://vns05.github.io/guess-my-number/)
+A fun number guessing game where players try to find the secret number with score tracking and interactive feedback.
+
+`JavaScript` `HTML5` `CSS3`
+
+---
+
+### Guess Japanese Word &nbsp; · &nbsp; [Live Demo](https://vns05.github.io/gusses-japanese-word/)
+
+A Japanese vocabulary guessing game built to make language learning more engaging through interactive word challenges.
+
+`JavaScript` `HTML5` `CSS3`
+
+---
+
+ More Coming Soon…
+
+I’m continuously building new projects while exploring Full Stack Development and Swift/iOS Development.
 
 ---
 
@@ -88,16 +117,6 @@ A Japanese learning app covering Hiragana, Katakana, vocabulary, and quizzes. Bu
   <img src="https://skillicons.dev/icons?i=swift" />
 </p>
 
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vns05&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vns05&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 <p align="center">
   <img
