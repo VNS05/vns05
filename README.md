@@ -1,19 +1,107 @@
-<h1 align="center">Hi 👋, I'm Sahil Kumar</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-- 🔭 I’m currently working on [HinaFlix](hinaflix.vercel.app/movies)
+<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
 
-- 🌱 I’m currently learning **SWIFT**
+# Hey, I'm Sahil Kumar
 
-- 👯 I’m looking to collaborate on [HinaFlix](hinaflix.vercel.app/movies)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full-Stack%20Developer;Open%20Source%20Enthusiast)](https://git.io/typing-svg)
 
-- 📫 How to reach me **ifoundhina@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+
+## 🔗 Connect with me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vns05)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ifoundhina@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vns0905)
+
+
+</div>
+
+---
+
+## About
+
+I’m an MCA graduate with a strong interest in building modern, user-focused software. My journey started with web development, and over time I’ve developed experience creating full-stack applications using React on the frontend and Node.js, Express, MySQL, and MongoDB on the backend.
+
+I enjoy turning ideas into practical, polished products—whether it’s designing intuitive user interfaces, developing scalable backend systems, or improving the overall user experience. Building projects has been one of the most rewarding ways for me to learn and grow as a developer.
+
+Recently, I’ve started exploring Swift and iOS development to expand my skill set beyond the web ecosystem. Learning mobile development has given me a fresh perspective on software design and user interaction.
+
+Beyond programming, I have a strong interest in Japanese language and culture. That interest has inspired projects like KanaBloom and continues to influence the creative side of my work. I’m always excited to learn new technologies, take on meaningful challenges, and build applications that people genuinely enjoy using.
+
+---
+
+## Projects
+
+### 🎬 HinaFlix &nbsp; · &nbsp; [Live Demo](https://hinaflix.vercel.app/movies)
+A movie discovery platform with a clean, streaming-service-style interface. Browse, search, and explore films without the clutter.
+
+`React` `JavaScript` `REST API`  `Vite` `Tailwind` `PostgreSQL` `GrapgQL`
+
+---
+
+### 🌸 KanaBloom
+A Japanese learning app covering Hiragana, Katakana, vocabulary, and quizzes. Built for people who want to actually retain what they learn.
+
+`React` `Node.js` `Express` `MySQL`
+
+---
+
+## What I'm focused on right now
+
+- 📱 Learning Swift & iOS development
+- ⚛️ Expanding HinaFlix with new features
+- 🔧 Deepening full stack fundamentals
+- 🗄️ Better database design & architecture
+- 🇯🇵 Growing the KanaBloom experience
+- 🚀 Shipping production-ready projects
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,javascript,html,css,sass,bootstrap,tailwind" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb" />
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vns05&show_icons=true&locale=en&layout=compact" alt="vns05" /></p>
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,c,cpp" />
+</p>
+
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### Currently Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=swift" />
+</p>
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vns05&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vns05&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=120&section=footer"
+    width="100%"
+  />
+</p>
